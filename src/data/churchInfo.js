@@ -6,7 +6,7 @@ export const SITE_INFO = {
   logo: "/logo.png", // place your transparent PNG or SVG in public/logo.png
   email: "hello@thehouseofworship.org", // replace with client's email
   phone: "+1 (555) 234-5678", // replace with client's phone
-  address: "240 Grace Avenue, Central Sanctuary", // replace with verified address
+  address: "Kolkata", // replace with verified address
   serviceTimes: "Sundays at 9:00 AM & 11:00 AM", // replace with confirmed times
 };
 
